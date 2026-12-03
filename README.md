@@ -2,6 +2,10 @@
 
 # Laravel Go Snov
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-snov?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-snov/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-snov/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-snov/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-snov?style=flat-square)](LICENSE.md)
+
 [Snov.io](https://snov.io) API client for [Laravel for Go](https://laravel.com/go): domain search, email finder and verifier, prospects, lists, technology checker and drip campaigns. Built on the framework's HTTP client, so `httpclienttest` fakes work in your tests.
 
 Go port of [jeffersongoncalves/laravel-snov](https://github.com/jeffersongoncalves/laravel-snov).
